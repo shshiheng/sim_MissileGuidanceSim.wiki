@@ -1,0 +1,4 @@
+This is a simulink program to verify the guidance laws.
+
+The commonly used guidance laws such as PPN, TPN, APN can be realized.
+
